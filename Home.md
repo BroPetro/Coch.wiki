@@ -6,5 +6,5 @@
 
 ***
 
-1. [Силка на репозиторій ](https://github.com/BroPetro/Coch)
-2. [Силка на wiki](https://github.com/BroPetro/Coch/wiki/_new)
+1. [репозиторій ](https://github.com/BroPetro/Coch)
+2. [Щоби створити нову сторінку](https://github.com/BroPetro/Coch/wiki/_new)
